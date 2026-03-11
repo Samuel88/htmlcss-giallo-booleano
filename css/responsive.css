@@ -1,13 +1,100 @@
 /******* SOPRA I 576px (BONUS) *********/
 @media screen and (min-width: 576px) {
+
+    .presentation img {
+        float: left;
+        margin: 10px;
+        margin-left: 0;
+    }
+
+    .social-networks {
+        flex-wrap: wrap;
+    }
+
+    .social-networks .btn {
+        flex-basis: calc(100% / 5 - (20px * 4) / 5);
+    }
+
 }
 
 /******* SOPRA I 768px *********/
 @media screen and (min-width: 768px) {
-	
+
+    #topbar {
+        justify-content: flex-start;
+    }
+
+    main {
+        padding: 50px;
+    }
+
+    .recipe-origin {
+        display: inline;
+    }
+
+    .recipe-title {
+        font-size: 1.3rem;
+    }
+
+    .quick-notes ul {
+        display: flex;
+        flex-wrap: wrap;
+        column-gap: 10px;
+    }
+
+    .quick-notes ul li {
+        flex-basis: calc(100% / 3 - (10px * 2) / 3);
+    }
+
+    .social-networks .btn {
+        font-size: 2rem;
+    }
+
+    .ads {
+        display: block;
+    }
+
 }
 
 /************ SOPRA I 992 ***************/
 @media screen and (min-width: 992px) {
-	
+    .recipe-title {
+        font-size: 2rem;
+    }
+
+    .recipe-card {
+        display: flex;
+
+        .recipe-video {
+            flex-basis: 70%;
+        }
+
+        .recipe-info {
+            flex-basis: 30%;
+        }
+    }
+
+    .quick-notes ul {
+        display: block;
+    }
+
+    .social-networks {
+
+        .btn {
+            font-size: 1rem;
+        }
+
+        .label {
+            display: inline;
+        }
+    }
+
+    footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        text-align: left;
+    }
+
+
 }
